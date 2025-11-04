@@ -1,0 +1,31 @@
+/* @tailwindcss v4 */
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-background: #d1d5db;
+  --color-primary: #ffedd5;
+  --color-primary-dark: #9ca3af;
+  --color-secondary: #6b7280;
+  --color-secondary-dark: #6b7280;
+}
+
+@layer base {
+  h1 {
+    @apply text-4xl font-bold text-orange-300;
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply font-semibold text-orange-600 px-4 py-2 transition-transform duration-200 rounded-md hover:scale-105 hover:bg-orange-100 hover:text-orange-700 hover:shadow-lg hover:font-bold;
+  }
+  .btn {
+    @apply transition-transform duration-200 hover:scale-105 shadow-lg font-semibold bg-primary text-orange-800 px-6 py-3 rounded-md border border-transparent hover:border-primary hover:bg-transparent hover:text-orange-200 hover:font-bold;
+  }
+  .btn-outline {
+    @apply transition-transform duration-200 hover:scale-105 shadow-lg font-semibold border border-primary text-orange-200 px-6 py-3 rounded-md hover:bg-primary hover:text-orange-800 hover:border-transparent hover:opacity-90 hover:font-bold;
+  }
+}
