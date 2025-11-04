@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XYZ Coffee Shop</title>
+    <link rel="stylesheet" href="output.css">
+    <script src="js/theme.js" defer></script>
+</head>
+
+<body class="min-h-screen bg-background w-full flex flex-col">
+    <!-- Navbar Section -->
+    <div class="z-40 w-full flex flex-col md:flex-row justify-between items-center px-6 py-4 shadow-lg bg-primary">
+        <!-- Left + Center grouped and centered -->
+        <div class="flex gap-4 items-center justify-center flex-grow mb-4 md:mb-0">
+            <a href="#" class="nav-link">Home</a>
+            <a href="#" class="nav-link">Menu</a>
+            <h1
+                class="transition-transform duration-200 hover:scale-105 text-2xl font-bold text-orange-600 mx-4 tracking-tight">
+                XYZ Coffee Shop
+            </h1>
+            <a href="#" class="nav-link">About</a>
+            <a href="#" class="nav-link">Contact</a>
+        </div>
+
+        <!-- Right toggle button -->
+        <button id="themeToggle"
+            class="transition-transform duration-200 hover:scale-105 w-8 h-8 flex items-center justify-center rounded-md hover:bg-orange-100 dark:hover:bg-orange-200 hover:shadow-lg">
+            <img src="img/mode/light-mode.png" alt="Toggle theme" class="w-6 h-6 block dark:hidden" />
+            <img src="img/mode/dark-mode.png" alt="Toggle theme" class="w-6 h-6 hidden dark:block" />
+        </button>
+    </div>
+    <!-- Hero Section -->
+    <section class="z-0 flex items-center justify-center flex-grow px-6 bg-cover bg-center"
+        style="background-image: url('img/pics/coffee-photo.avif');">
+        <div class="absolute inset-0 bg-black/15 backdrop-blur-sm"></div>
+        <div class="text-center relative z-10">
+            <h2 class="drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)] font-bold text-7xl text-orange-500 tracking-tight">Brew.
+                Blend. Bond.
+            </h2>
+            <p class="italic text-lg mt-4 text-orange-200">Good coffee brings people together.</p>
+            <div class="flex justify-center mt-6 gap-8">
+                <a href="#" class="btn">
+                    Explore Menu
+                </a>
+                <a href="#" class="btn-outline">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Features -->
+    <section>
+        <div>
+        </div>
+    </section>
+    <!-- Menu -->
+</body>
+
+</html>
